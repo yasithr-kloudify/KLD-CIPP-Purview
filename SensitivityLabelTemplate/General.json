@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "SensitivityLabelTemplate",
+  "RowKey": "5ee92fc4-090c-4053-af74-c500d4371113",
+  "JSON": "{\"DisplayName\":\"General\",\"Name\":\"General\",\"Comment\":\"Kloudify standard General classification for routine business information that is not approved for public release.\",\"Settings\":[\"[color, #EAA300]\",\"[isparent, False]\",\"[contenttype, File, Email, Teamwork]\",\"[tooltip, Everyday business information intended for internal use and approved business collaboration.]\",\"[displayname, General]\"],\"LabelActions\":[],\"Conditions\":[],\"LocaleSettings\":[\"{\\\"LocaleKey\\\":\\\"displayName\\\",\\\"Settings\\\":[{\\\"Key\\\":\\\"default\\\",\\\"Value\\\":\\\"General\\\"}]}\",\"{\\\"LocaleKey\\\":\\\"tooltip\\\",\\\"Settings\\\":[{\\\"Key\\\":\\\"default\\\",\\\"Value\\\":\\\"Everyday business information intended for internal use and approved business collaboration.\\\"}]}\"],\"ParentId\":null,\"Tooltip\":\"Everyday business information intended for internal use and approved business collaboration.\",\"ContentType\":\"File, Email, Teamwork\",\"ParentLabelDisplayName\":null,\"Priority\":2,\"Disabled\":false}"
+}
